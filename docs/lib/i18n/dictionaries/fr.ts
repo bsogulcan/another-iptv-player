@@ -6,7 +6,7 @@ const fr: Dictionary = {
     home: {
       title: "Another IPTV Player — Lecteur IPTV gratuit et open source",
       description:
-        "Un lecteur IPTV gratuit et open source pour iPhone, iPad et Mac. Toutes les fonctions premium des lecteurs payants — Xtream Codes et M3U, guide TV (EPG), AirPlay, téléchargements hors ligne, PiP, HDR — sans pub, sans suivi, sans frais.",
+        "Un lecteur IPTV gratuit et open source pour iPhone, iPad et Mac. Toutes les fonctions premium des lecteurs payants — Xtream Codes et M3U, guide TV (EPG), AirPlay, téléchargements hors ligne, PiP, HDR — sans suivi.",
     },
     faq: {
       title: "FAQ — Another IPTV Player",
@@ -40,7 +40,7 @@ const fr: Dictionary = {
   },
 
   hero: {
-    badge: "Gratuit et open source — sans pub, sans suivi",
+    badge: "Gratuit et open source — sans suivi",
     titleLine1: "Toutes les chaînes.",
     titlePre: "Un seul lecteur ",
     titleHighlight: "magnifique",
@@ -141,7 +141,7 @@ const fr: Dictionary = {
       "Stats d'abonnement et de contenu",
       "Lignes « Ajoutés récemment »",
       "10+ langues",
-      "Sans pub · sans suivi",
+      "Sans suivi",
       "Gratuit et open source",
     ],
   },
@@ -166,7 +166,7 @@ const fr: Dictionary = {
       },
       {
         title: "Appuyez sur lecture",
-        body: "Parcourez la TV en direct, les films et les séries avec une expérience rapide, native et sans pub sur tous vos appareils.",
+        body: "Parcourez la TV en direct, les films et les séries avec une expérience rapide et native sur tous vos appareils.",
       },
     ],
     headsUp: "À noter",
@@ -202,7 +202,7 @@ const fr: Dictionary = {
         body: "Chaque ligne est publique. Auditez, forkez, contribuez — une transparence vérifiable.",
       },
       {
-        title: "Sans pub, sans suivi",
+        title: "Sans suivi",
         body: "Nous ne collectons aucune analytique ni télémétrie dans l'app. Ce que vous regardez vous appartient.",
       },
       {
@@ -218,7 +218,7 @@ const fr: Dictionary = {
 
   footer: {
     tagline:
-      "Un lecteur IPTV gratuit et open source pour iPhone, iPad et Mac. Sans pub. Sans suivi. Sans frais.",
+      "Un lecteur IPTV gratuit et open source pour iPhone, iPad et Mac. Sans suivi.",
     product: "Produit",
     help: "Aide",
     project: "Projet",
@@ -256,13 +256,13 @@ const fr: Dictionary = {
     howTo: [
       "Obtenez les identifiants Xtream Codes de votre fournisseur IPTV (URL du serveur, identifiant, mot de passe) — ou un lien de playlist M3U/M3U8.",
       "Saisissez ces identifiants dans l'app pour accéder à vos chaînes, films et séries.",
-      "Profitez d'une expérience IPTV riche, sans pub et open source sur chaque appareil.",
+      "Profitez d'une expérience IPTV riche et open source sur chaque appareil.",
     ],
     whyTitle: "Pourquoi Another IPTV Player ?",
     why: [
       "100 % gratuit, pour toujours",
       "Entièrement open source — une transparence digne de confiance",
-      "Sans pub, sans suivi, sans frais cachés",
+      "Sans suivi, sans frais cachés",
       "Développement porté par la communauté",
     ],
     needHelpTitle: "Besoin d'aide ?",

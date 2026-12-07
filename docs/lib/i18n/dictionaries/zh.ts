@@ -6,7 +6,7 @@ const zh: Dictionary = {
     home: {
       title: "Another IPTV Player — 免费开源的 IPTV 播放器",
       description:
-        "一款适用于 iPhone、iPad 与 Mac 的免费开源 IPTV 播放器。付费播放器的全部高级功能——Xtream Codes 与 M3U 支持、电视指南 (EPG)、AirPlay、离线下载、画中画、HDR——没有广告、没有跟踪、没有费用。",
+        "一款适用于 iPhone、iPad 与 Mac 的免费开源 IPTV 播放器。付费播放器的全部高级功能——Xtream Codes 与 M3U 支持、电视指南 (EPG)、AirPlay、离线下载、画中画、HDR——没有跟踪。",
     },
     faq: {
       title: "常见问题 — Another IPTV Player",
@@ -40,7 +40,7 @@ const zh: Dictionary = {
   },
 
   hero: {
-    badge: "免费开源 — 无广告，无跟踪",
+    badge: "免费开源 — 无跟踪",
     titleLine1: "所有频道。",
     titlePre: "一个 ",
     titleHighlight: "出色",
@@ -141,7 +141,7 @@ const zh: Dictionary = {
       "订阅与内容统计",
       "“最近添加”行",
       "10+ 种语言",
-      "无广告 · 无跟踪",
+      "无跟踪",
       "免费且开源",
     ],
   },
@@ -166,7 +166,7 @@ const zh: Dictionary = {
       },
       {
         title: "点击播放",
-        body: "在你所有的设备上，以快速、原生、无广告的体验浏览直播电视、电影和剧集。",
+        body: "在你所有的设备上，以快速、原生的体验浏览直播电视、电影和剧集。",
       },
     ],
     headsUp: "请注意",
@@ -202,7 +202,7 @@ const zh: Dictionary = {
         body: "每一行代码都公开。审查它、复刻它、贡献它——可验证的透明。",
       },
       {
-        title: "无广告，无跟踪",
+        title: "无跟踪",
         body: "我们在应用中不收集任何分析数据和遥测。你看的内容只属于你。",
       },
       {
@@ -218,7 +218,7 @@ const zh: Dictionary = {
 
   footer: {
     tagline:
-      "适用于 iPhone、iPad 和 Mac 的免费开源 IPTV 播放器。无广告。无跟踪。无费用。",
+      "适用于 iPhone、iPad 和 Mac 的免费开源 IPTV 播放器。无跟踪。",
     product: "产品",
     help: "帮助",
     project: "项目",
@@ -256,13 +256,13 @@ const zh: Dictionary = {
     howTo: [
       "获取你的 IPTV 提供商的 Xtream Codes 信息（服务器 URL、用户名、密码）——或一个 M3U/M3U8 播放列表链接。",
       "在应用中输入这些凭据，即可访问你的频道、电影和剧集。",
-      "在每台设备上享受功能丰富、无广告、开源的 IPTV 体验。",
+      "在每台设备上享受功能丰富、开源的 IPTV 体验。",
     ],
     whyTitle: "为什么选择 Another IPTV Player？",
     why: [
       "100% 免费，永久免费",
       "完全开源——值得信赖的透明",
-      "无广告、无跟踪、无隐藏费用",
+      "无跟踪、无隐藏费用",
       "社区驱动的开发",
     ],
     needHelpTitle: "需要帮助？",

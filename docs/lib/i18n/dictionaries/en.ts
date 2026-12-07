@@ -4,7 +4,7 @@ const en = {
     home: {
       title: "Another IPTV Player — Free & Open Source IPTV Streaming",
       description:
-        "A free, open-source IPTV player for iPhone, iPad & Mac. All the premium features of paid players — Xtream Codes & M3U support, TV Guide (EPG), AirPlay, offline downloads, PiP, HDR — with no ads, no tracking, no fees.",
+        "A free, open-source IPTV player for iPhone, iPad & Mac. All the premium features of paid players — Xtream Codes & M3U support, TV Guide (EPG), AirPlay, offline downloads, PiP, HDR — with no tracking.",
     },
     faq: {
       title: "FAQ — Another IPTV Player",
@@ -38,7 +38,7 @@ const en = {
   },
 
   hero: {
-    badge: "Free & open source — no ads, no tracking",
+    badge: "Free & open source — no tracking",
     titleLine1: "Every channel.",
     titlePre: "One ",
     titleHighlight: "beautiful",
@@ -139,7 +139,7 @@ const en = {
       "Subscription & content stats",
       "Recently added rows",
       "10+ languages",
-      "No ads · no tracking",
+      "No tracking",
       "Free & open source",
     ],
   },
@@ -164,7 +164,7 @@ const en = {
       },
       {
         title: "Press play",
-        body: "Browse live TV, movies, and series with a fast, native, ad-free experience on every device you own.",
+        body: "Browse live TV, movies, and series with a fast, native experience on every device you own.",
       },
     ],
     headsUp: "Heads up",
@@ -200,7 +200,7 @@ const en = {
         body: "Every line is public. Audit it, fork it, contribute — transparency you can verify.",
       },
       {
-        title: "No ads, no tracking",
+        title: "No tracking",
         body: "We collect zero analytics and zero telemetry in the app. Your viewing stays yours.",
       },
       {
@@ -216,7 +216,7 @@ const en = {
 
   footer: {
     tagline:
-      "A free & open-source IPTV player for iPhone, iPad, and Mac. No ads. No tracking. No fees.",
+      "A free & open-source IPTV player for iPhone, iPad, and Mac. No tracking.",
     product: "Product",
     help: "Help",
     project: "Project",
@@ -254,13 +254,13 @@ const en = {
     howTo: [
       "Obtain your IPTV provider's Xtream Codes details (server URL, username, password) — or an M3U/M3U8 playlist link.",
       "Enter these credentials in the app to access your channels, movies, and series.",
-      "Enjoy a feature-rich, ad-free, open-source IPTV experience on every device.",
+      "Enjoy a feature-rich, open-source IPTV experience on every device.",
     ],
     whyTitle: "Why Another IPTV Player?",
     why: [
       "100% free, forever",
       "Completely open source — transparency you can trust",
-      "No ads, no tracking, no hidden fees",
+      "No tracking, no hidden fees",
       "Community-driven development",
     ],
     needHelpTitle: "Need help?",

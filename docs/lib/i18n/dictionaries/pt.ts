@@ -6,7 +6,7 @@ const pt: Dictionary = {
     home: {
       title: "Another IPTV Player — Reprodutor IPTV gratuito e de código aberto",
       description:
-        "Um reprodutor IPTV gratuito e de código aberto para iPhone, iPad e Mac. Todos os recursos premium dos players pagos — Xtream Codes e M3U, Guia de TV (EPG), AirPlay, downloads offline, PiP, HDR — sem anúncios, sem rastreamento, sem taxas.",
+        "Um reprodutor IPTV gratuito e de código aberto para iPhone, iPad e Mac. Todos os recursos premium dos players pagos — Xtream Codes e M3U, Guia de TV (EPG), AirPlay, downloads offline, PiP, HDR — sem rastreamento.",
     },
     faq: {
       title: "Perguntas frequentes — Another IPTV Player",
@@ -40,7 +40,7 @@ const pt: Dictionary = {
   },
 
   hero: {
-    badge: "Gratuito e de código aberto — sem anúncios, sem rastreamento",
+    badge: "Gratuito e de código aberto — sem rastreamento",
     titleLine1: "Todos os canais.",
     titlePre: "Um único player ",
     titleHighlight: "incrível",
@@ -141,7 +141,7 @@ const pt: Dictionary = {
       "Estatísticas de assinatura e conteúdo",
       "Linhas de “Adicionados recentemente”",
       "10+ idiomas",
-      "Sem anúncios · sem rastreamento",
+      "Sem rastreamento",
       "Gratuito e de código aberto",
     ],
   },
@@ -166,7 +166,7 @@ const pt: Dictionary = {
       },
       {
         title: "Aperte play",
-        body: "Navegue por TV ao vivo, filmes e séries com uma experiência rápida, nativa e sem anúncios em todos os seus dispositivos.",
+        body: "Navegue por TV ao vivo, filmes e séries com uma experiência rápida e nativa em todos os seus dispositivos.",
       },
     ],
     headsUp: "Atenção",
@@ -202,7 +202,7 @@ const pt: Dictionary = {
         body: "Cada linha é pública. Audite, faça fork, contribua — transparência que você pode verificar.",
       },
       {
-        title: "Sem anúncios, sem rastreamento",
+        title: "Sem rastreamento",
         body: "Não coletamos nenhuma análise nem telemetria no app. O que você assiste é só seu.",
       },
       {
@@ -218,7 +218,7 @@ const pt: Dictionary = {
 
   footer: {
     tagline:
-      "Um reprodutor IPTV gratuito e de código aberto para iPhone, iPad e Mac. Sem anúncios. Sem rastreamento. Sem taxas.",
+      "Um reprodutor IPTV gratuito e de código aberto para iPhone, iPad e Mac. Sem rastreamento.",
     product: "Produto",
     help: "Ajuda",
     project: "Projeto",
@@ -256,13 +256,13 @@ const pt: Dictionary = {
     howTo: [
       "Obtenha os dados Xtream Codes do seu provedor IPTV (URL do servidor, usuário, senha) — ou um link de lista M3U/M3U8.",
       "Informe essas credenciais no app para acessar seus canais, filmes e séries.",
-      "Aproveite uma experiência IPTV completa, sem anúncios e de código aberto em todos os dispositivos.",
+      "Aproveite uma experiência IPTV completa e de código aberto em todos os dispositivos.",
     ],
     whyTitle: "Por que o Another IPTV Player?",
     why: [
       "100% gratuito, para sempre",
       "Totalmente de código aberto — transparência em que confiar",
-      "Sem anúncios, sem rastreamento, sem taxas ocultas",
+      "Sem rastreamento, sem taxas ocultas",
       "Desenvolvimento movido pela comunidade",
     ],
     needHelpTitle: "Precisa de ajuda?",

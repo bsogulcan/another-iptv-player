@@ -6,7 +6,7 @@ const tr: Dictionary = {
     home: {
       title: "Another IPTV Player — Ücretsiz ve Açık Kaynak IPTV Oynatıcı",
       description:
-        "iPhone, iPad ve Mac için ücretsiz, açık kaynaklı bir IPTV oynatıcı. Ücretli oynatıcıların tüm premium özellikleri — Xtream Codes ve M3U desteği, TV Rehberi (EPG), AirPlay, çevrimdışı indirme, PiP, HDR — reklamsız, izleme yok, ücret yok.",
+        "iPhone, iPad ve Mac için ücretsiz, açık kaynaklı bir IPTV oynatıcı. Ücretli oynatıcıların tüm premium özellikleri — Xtream Codes ve M3U desteği, TV Rehberi (EPG), AirPlay, çevrimdışı indirme, PiP, HDR — izleme yok.",
     },
     faq: {
       title: "SSS — Another IPTV Player",
@@ -40,7 +40,7 @@ const tr: Dictionary = {
   },
 
   hero: {
-    badge: "Ücretsiz ve açık kaynak — reklam yok, izleme yok",
+    badge: "Ücretsiz ve açık kaynak — izleme yok",
     titleLine1: "Her kanal.",
     titlePre: "Tek bir ",
     titleHighlight: "harika",
@@ -141,7 +141,7 @@ const tr: Dictionary = {
       "Abonelik ve içerik istatistikleri",
       "Son eklenenler satırları",
       "10+ dil",
-      "Reklam yok · izleme yok",
+      "İzleme yok",
       "Ücretsiz ve açık kaynak",
     ],
   },
@@ -166,7 +166,7 @@ const tr: Dictionary = {
       },
       {
         title: "Oynat'a bas",
-        body: "Sahip olduğun her cihazda hızlı, native ve reklamsız bir deneyimle canlı TV, film ve dizilere göz at.",
+        body: "Sahip olduğun her cihazda hızlı ve native bir deneyimle canlı TV, film ve dizilere göz at.",
       },
     ],
     headsUp: "Dikkat",
@@ -202,7 +202,7 @@ const tr: Dictionary = {
         body: "Her satır herkese açık. İncele, çatalla, katkı ver — doğrulayabileceğin şeffaflık.",
       },
       {
-        title: "Reklam yok, izleme yok",
+        title: "İzleme yok",
         body: "Uygulamada sıfır analitik ve sıfır telemetri toplarız. İzlediklerin sana aittir.",
       },
       {
@@ -218,7 +218,7 @@ const tr: Dictionary = {
 
   footer: {
     tagline:
-      "iPhone, iPad ve Mac için ücretsiz ve açık kaynaklı bir IPTV oynatıcı. Reklam yok. İzleme yok. Ücret yok.",
+      "iPhone, iPad ve Mac için ücretsiz ve açık kaynaklı bir IPTV oynatıcı. İzleme yok.",
     product: "Ürün",
     help: "Yardım",
     project: "Proje",
@@ -256,13 +256,13 @@ const tr: Dictionary = {
     howTo: [
       "IPTV sağlayıcının Xtream Codes bilgilerini (sunucu URL'si, kullanıcı adı, şifre) — veya bir M3U/M3U8 oynatma listesi bağlantısını edin.",
       "Kanallarına, filmlerine ve dizilerine erişmek için bu bilgileri uygulamaya gir.",
-      "Her cihazda zengin özellikli, reklamsız, açık kaynaklı bir IPTV deneyiminin tadını çıkar.",
+      "Her cihazda zengin özellikli, açık kaynaklı bir IPTV deneyiminin tadını çıkar.",
     ],
     whyTitle: "Neden Another IPTV Player?",
     why: [
       "%100 ücretsiz, sonsuza dek",
       "Tamamen açık kaynak — güvenebileceğin şeffaflık",
-      "Reklam yok, izleme yok, gizli ücret yok",
+      "İzleme yok, gizli ücret yok",
       "Toplulukla gelişen bir proje",
     ],
     needHelpTitle: "Yardıma mı ihtiyacın var?",

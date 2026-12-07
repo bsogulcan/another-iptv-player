@@ -6,7 +6,7 @@ const de: Dictionary = {
     home: {
       title: "Another IPTV Player — Kostenloser & Open-Source IPTV-Player",
       description:
-        "Ein kostenloser, quelloffener IPTV-Player für iPhone, iPad & Mac. Alle Premium-Funktionen kostenpflichtiger Player — Xtream Codes & M3U, TV-Guide (EPG), AirPlay, Offline-Downloads, PiP, HDR — ohne Werbung, ohne Tracking, ohne Gebühren.",
+        "Ein kostenloser, quelloffener IPTV-Player für iPhone, iPad & Mac. Alle Premium-Funktionen kostenpflichtiger Player — Xtream Codes & M3U, TV-Guide (EPG), AirPlay, Offline-Downloads, PiP, HDR — ohne Tracking.",
     },
     faq: {
       title: "FAQ — Another IPTV Player",
@@ -40,7 +40,7 @@ const de: Dictionary = {
   },
 
   hero: {
-    badge: "Kostenlos & Open Source — keine Werbung, kein Tracking",
+    badge: "Kostenlos & Open Source — kein Tracking",
     titleLine1: "Jeder Sender.",
     titlePre: "Ein ",
     titleHighlight: "wunderbarer",
@@ -141,7 +141,7 @@ const de: Dictionary = {
       "Abo- & Inhaltsstatistiken",
       "Zeilen „Kürzlich hinzugefügt“",
       "10+ Sprachen",
-      "Keine Werbung · kein Tracking",
+      "Kein Tracking",
       "Kostenlos & Open Source",
     ],
   },
@@ -166,7 +166,7 @@ const de: Dictionary = {
       },
       {
         title: "Auf Play drücken",
-        body: "Durchstöbere Live-TV, Filme und Serien mit einem schnellen, nativen, werbefreien Erlebnis auf jedem deiner Geräte.",
+        body: "Durchstöbere Live-TV, Filme und Serien mit einem schnellen, nativen Erlebnis auf jedem deiner Geräte.",
       },
     ],
     headsUp: "Hinweis",
@@ -202,7 +202,7 @@ const de: Dictionary = {
         body: "Jede Zeile ist öffentlich. Prüfe sie, forke sie, trag bei — Transparenz, die du verifizieren kannst.",
       },
       {
-        title: "Keine Werbung, kein Tracking",
+        title: "Kein Tracking",
         body: "Wir sammeln in der App null Analytik und null Telemetrie. Was du schaust, bleibt deine Sache.",
       },
       {
@@ -218,7 +218,7 @@ const de: Dictionary = {
 
   footer: {
     tagline:
-      "Ein kostenloser & quelloffener IPTV-Player für iPhone, iPad und Mac. Keine Werbung. Kein Tracking. Keine Gebühren.",
+      "Ein kostenloser & quelloffener IPTV-Player für iPhone, iPad und Mac. Kein Tracking.",
     product: "Produkt",
     help: "Hilfe",
     project: "Projekt",
@@ -256,13 +256,13 @@ const de: Dictionary = {
     howTo: [
       "Besorge dir die Xtream-Codes-Daten deines IPTV-Anbieters (Server-URL, Benutzername, Passwort) — oder einen M3U/M3U8-Playlist-Link.",
       "Gib diese Zugangsdaten in der App ein, um auf deine Sender, Filme und Serien zuzugreifen.",
-      "Genieße ein funktionsreiches, werbefreies, quelloffenes IPTV-Erlebnis auf jedem Gerät.",
+      "Genieße ein funktionsreiches, quelloffenes IPTV-Erlebnis auf jedem Gerät.",
     ],
     whyTitle: "Warum Another IPTV Player?",
     why: [
       "100 % kostenlos, für immer",
       "Komplett Open Source — Transparenz, der du vertrauen kannst",
-      "Keine Werbung, kein Tracking, keine versteckten Gebühren",
+      "Kein Tracking, keine versteckten Gebühren",
       "Community-getriebene Entwicklung",
     ],
     needHelpTitle: "Brauchst du Hilfe?",
