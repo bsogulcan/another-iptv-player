@@ -21,7 +21,7 @@ const pt: Dictionary = {
     privacy: {
       title: "Política de Privacidade — Another IPTV Player",
       description:
-        "O app não inclui SDKs de publicidade ou rastreamento. Dados locais, relatórios de suporte opcionais e compras da Apple são explicados abaixo.",
+        "A versão gratuita mostra anúncios do Google AdMob; o Premium os remove. O app não inclui SDKs de análise ou rastreamento. Dados locais, relatórios de suporte opcionais e compras da Apple são explicados abaixo.",
     },
   },
 
@@ -329,13 +329,14 @@ const pt: Dictionary = {
       app: {
         title: "O app",
         intro:
-          "O app não inclui SDKs de publicidade ou rastreamento. Dados locais, relatórios de suporte opcionais e compras da Apple são explicados abaixo.",
+          "A versão gratuita mostra anúncios do Google AdMob; o Premium os remove. O app não inclui SDKs de análise ou rastreamento. Dados locais, relatórios de suporte opcionais e compras da Apple são explicados abaixo.",
         points: [
           "Listas IPTV, credenciais e listas de canais são armazenadas apenas localmente no seu dispositivo.",
           "O suporte no iOS 3.0.0 é opcional. Os relatórios incluem sua mensagem, versões do app e do iOS, modelo do dispositivo e data. Ao enviar um e-mail, nós e nosso provedor Gmail também recebemos seu nome de remetente e endereço de e-mail. Nada é enviado automaticamente.",
           "Os anexos de diagnóstico vêm desativados e podem ser visualizados antes do envio. Os logs locais incluem eventos, erros de reprodução e detalhes de respostas da API; o arquivo tem limite de tamanho e de idade de sete dias. URLs e campos de credenciais reconhecidos são ocultados; confira o conteúdo antes de compartilhar.",
           "Os e-mails de suporte e anexos são usados para responder e resolver problemas, não para publicidade ou rastreamento. Nós os excluímos da caixa de suporte em até 30 dias após encerrar a solicitação. Para exclusão antecipada, escreva para bsogulcan@gmail.com. Cópias no seu provedor de e-mail ou compartilhamento seguem as políticas dele.",
-          "O app continua gratuito. O iOS oferece gorjetas opcionais por compras consumíveis únicas da Apple; elas não desbloqueiam recursos nem são assinaturas. A Apple processa o pagamento. Não recebemos dados de cartão ou bancários; o app não envia registros de compras a um servidor do desenvolvedor.",
+          "O Premium é opcional e vendido pela compra dentro do app da Apple: uma assinatura mensal ou anual com renovação automática, ou uma compra única vitalícia. Ele remove os anúncios e desbloqueia recursos extras. A Apple processa o pagamento. Não recebemos dados de cartão ou bancários, e o app não envia registros de compra a um servidor do desenvolvedor. As assinaturas podem ser canceladas nos ajustes da conta da App Store.",
+          "Os anúncios da versão gratuita são exibidos pelo Google AdMob. Eles não são personalizados: o app não pede permissão de rastreamento e não lê o identificador de publicidade do dispositivo (IDFA). Para exibir e medir anúncios e evitar fraudes, o Google pode coletar informações do dispositivo, um identificador específico do app, a localização aproximada a partir do endereço IP, interações com anúncios e dados de diagnóstico, conforme a política de privacidade do Google. Onde for obrigatório (por exemplo, no EEE e no Reino Unido), o app pede consentimento pelo formulário do Google; a escolha pode ser alterada depois nos ajustes do app. O Premium remove os anúncios.",
         ],
       },
       website: {

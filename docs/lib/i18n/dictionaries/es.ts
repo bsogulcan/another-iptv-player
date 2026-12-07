@@ -21,7 +21,7 @@ const es: Dictionary = {
     privacy: {
       title: "Política de privacidad — Another IPTV Player",
       description:
-        "La app no incluye SDK de publicidad ni seguimiento. A continuación se explican los datos locales, los informes de soporte opcionales y las compras de Apple.",
+        "La versión gratuita muestra anuncios de Google AdMob; Premium los elimina. La app no incluye SDK de analítica ni de seguimiento. A continuación se explican los datos locales, los informes de soporte opcionales y las compras de Apple.",
     },
   },
 
@@ -329,13 +329,14 @@ const es: Dictionary = {
       app: {
         title: "La app",
         intro:
-          "La app no incluye SDK de publicidad ni seguimiento. A continuación se explican los datos locales, los informes de soporte opcionales y las compras de Apple.",
+          "La versión gratuita muestra anuncios de Google AdMob; Premium los elimina. La app no incluye SDK de analítica ni de seguimiento. A continuación se explican los datos locales, los informes de soporte opcionales y las compras de Apple.",
         points: [
           "Las listas IPTV, las credenciales y las listas de canales se almacenan solo localmente en tu dispositivo.",
           "El soporte en iOS 3.0.0 es opcional. Los informes incluyen tu mensaje, versiones de la app y de iOS, modelo del dispositivo y fecha. Al enviar un correo, nosotros y nuestro proveedor Gmail recibimos también tu nombre de remitente y dirección de correo. Nada se envía automáticamente.",
           "Los adjuntos de diagnóstico están desactivados por defecto y se pueden previsualizar. Los registros locales incluyen eventos, errores de reproducción y detalles de respuestas API; el archivo tiene límites de tamaño y antigüedad de siete días. Se ocultan las URL y los campos de credenciales reconocidos; revisa el contenido antes de compartirlo.",
           "Los correos de soporte y sus adjuntos se usan para responder y resolver problemas, no para publicidad ni seguimiento. Los eliminamos del buzón de soporte en un máximo de 30 días tras cerrar la solicitud. Puedes solicitar su eliminación anticipada en bsogulcan@gmail.com. Las copias de tu proveedor de correo o de uso compartido están sujetas a sus políticas.",
-          "La app sigue siendo gratuita. iOS ofrece propinas opcionales mediante compras consumibles únicas de Apple; no desbloquean funciones ni son suscripciones. Apple procesa el pago. No recibimos datos bancarios ni de tarjetas; la app no sube registros de compras a un servidor del desarrollador.",
+          "Premium es opcional y se vende mediante la compra dentro de la app de Apple: una suscripción mensual o anual de renovación automática, o una compra única de por vida. Elimina los anuncios y desbloquea funciones adicionales. Apple procesa el pago. No recibimos datos de tarjeta ni bancarios, y la app no sube registros de compra a un servidor del desarrollador. Las suscripciones se pueden cancelar en los ajustes de la cuenta de App Store.",
+          "Los anuncios de la versión gratuita los sirve Google AdMob. No están personalizados: la app no pide permiso de seguimiento ni lee el identificador de publicidad del dispositivo (IDFA). Para mostrar y medir anuncios y prevenir fraudes, Google puede recopilar información del dispositivo, un identificador propio de la app, la ubicación aproximada a partir de la dirección IP, interacciones con anuncios y datos de diagnóstico, según la política de privacidad de Google. Donde es obligatorio (por ejemplo, en el EEE y el Reino Unido), la app pide consentimiento con el formulario de Google; la elección se puede cambiar más tarde en los ajustes de la app. Premium elimina los anuncios.",
         ],
       },
       website: {

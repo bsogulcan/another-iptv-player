@@ -21,7 +21,7 @@ const fr: Dictionary = {
     privacy: {
       title: "Politique de confidentialité — Another IPTV Player",
       description:
-        "L’app ne contient aucun SDK publicitaire ou de suivi. Les données locales, les demandes d’assistance facultatives et les achats Apple sont décrits ci-dessous.",
+        "La version gratuite affiche des publicités Google AdMob ; Premium les supprime. L’app ne contient aucun SDK d’analyse ou de suivi. Les données locales, les demandes d’assistance facultatives et les achats Apple sont décrits ci-dessous.",
     },
   },
 
@@ -329,13 +329,14 @@ const fr: Dictionary = {
       app: {
         title: "L'application",
         intro:
-          "L’app ne contient aucun SDK publicitaire ou de suivi. Les données locales, les demandes d’assistance facultatives et les achats Apple sont décrits ci-dessous.",
+          "La version gratuite affiche des publicités Google AdMob ; Premium les supprime. L’app ne contient aucun SDK d’analyse ou de suivi. Les données locales, les demandes d’assistance facultatives et les achats Apple sont décrits ci-dessous.",
         points: [
           "Les playlists IPTV, les identifiants et les listes de chaînes sont stockés uniquement en local sur votre appareil.",
           "L’assistance sous iOS 3.0.0 est facultative. Les rapports incluent votre message, les versions de l’app et d’iOS, le modèle de l’appareil et la date. En envoyant un e-mail, vous transmettez aussi votre nom d’expéditeur et votre adresse à nous et à notre fournisseur Gmail. Rien n’est envoyé automatiquement.",
           "Les pièces jointes de diagnostic sont désactivées par défaut et peuvent être prévisualisées. Les journaux locaux contiennent des événements, erreurs de lecture et détails de réponses API ; leur archive est limitée en taille et à sept jours d’ancienneté. Les URL et champs d’identifiants reconnus sont masqués ; vérifiez le contenu avant le partage.",
           "Les e-mails d’assistance et leurs pièces jointes servent à répondre aux demandes et résoudre les problèmes, sans publicité ni suivi. Nous les supprimons de notre boîte d’assistance au plus tard 30 jours après la clôture de la demande. Pour une suppression anticipée, écrivez à bsogulcan@gmail.com. Les copies de votre fournisseur de messagerie ou de partage suivent ses propres règles.",
-          "L’app reste gratuite. iOS propose des pourboires facultatifs sous forme d’achats consommables uniques via Apple ; ils ne débloquent aucune fonction et ne sont pas des abonnements. Apple traite le paiement. Nous ne recevons aucune donnée bancaire ou de carte ; l’app ne transmet aucun historique d’achat à un serveur du développeur.",
+          "Premium est facultatif et vendu via l’achat intégré d’Apple : un abonnement mensuel ou annuel à renouvellement automatique, ou un achat unique à vie. Il supprime les publicités et débloque des fonctions supplémentaires. Apple traite le paiement. Nous ne recevons aucune donnée de carte ou bancaire, et l’app n’envoie aucun historique d’achat à un serveur du développeur. Un abonnement peut être résilié dans les réglages du compte App Store.",
+          "Les publicités de la version gratuite sont diffusées par Google AdMob. Elles ne sont pas personnalisées : l’app ne demande pas l’autorisation de suivi et ne lit pas l’identifiant publicitaire de l’appareil (IDFA). Pour afficher et mesurer les publicités et prévenir la fraude, Google peut collecter des informations sur l’appareil, un identifiant propre à l’app, une localisation approximative déduite de l’adresse IP, les interactions avec les publicités et des données de diagnostic, conformément à sa politique de confidentialité. Là où c’est obligatoire (par exemple dans l’EEE et au Royaume-Uni), l’app demande le consentement via le formulaire de Google ; ce choix peut être modifié plus tard dans les réglages de l’app. Premium supprime les publicités.",
         ],
       },
       website: {

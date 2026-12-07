@@ -21,7 +21,7 @@ const tr: Dictionary = {
     privacy: {
       title: "Gizlilik Politikası — Another IPTV Player",
       description:
-        "Uygulamada reklam veya izleme SDK'sı yoktur. Yerel veriler, isteğe bağlı destek raporları ve Apple satın alımları aşağıda açıklanmıştır.",
+        "Ücretsiz sürüm Google AdMob reklamları gösterir; Premium reklamları kaldırır. Uygulamada analitik veya izleme SDK'sı yoktur. Yerel veriler, isteğe bağlı destek raporları ve Apple satın alımları aşağıda açıklanmıştır.",
     },
   },
 
@@ -329,13 +329,14 @@ const tr: Dictionary = {
       app: {
         title: "Uygulama",
         intro:
-          "Uygulamada reklam veya izleme SDK'sı yoktur. Yerel veriler, isteğe bağlı destek raporları ve Apple satın alımları aşağıda açıklanmıştır.",
+          "Ücretsiz sürüm Google AdMob reklamları gösterir; Premium reklamları kaldırır. Uygulamada analitik veya izleme SDK'sı yoktur. Yerel veriler, isteğe bağlı destek raporları ve Apple satın alımları aşağıda açıklanmıştır.",
         points: [
           "IPTV oynatma listeleri, kimlik bilgileri ve kanal listeleri yalnızca cihazında yerel olarak saklanır.",
           "iOS 3.0.0'da destek isteğe bağlıdır. Raporlar mesajını, uygulama ve iOS sürümünü, cihaz modelini ve tarihi içerir. E-posta gönderdiğinde gönderen adın ve e-posta adresin de bize ve e-posta sağlayıcımız Gmail'e iletilir. Hiçbir şey otomatik gönderilmez.",
           "Tanılama eki varsayılan olarak kapalıdır ve önizlenebilir. Yerel loglar uygulama olaylarını, oynatma hatalarını ve API yanıt ayrıntılarını içerir; arşivin boyutu ve yaşı (yedi gün) sınırlıdır. Tanınan URL ve kimlik bilgisi alanları maskelenir; yine de paylaşmadan önce içeriği gözden geçir.",
           "Destek e-postaları ve ekler yalnızca talepleri yanıtlamak ve sorunları çözmek için kullanılır; reklam veya takip için kullanılmaz. Talep kapandıktan sonra en fazla 30 gün içinde destek posta kutumuzdan silinir. Daha erken silinmesi için bsogulcan@gmail.com adresine yazabilirsin. E-posta veya paylaşım sağlayıcındaki kopyalar için o sağlayıcının saklama politikası geçerlidir.",
-          "Uygulama ücretsiz kalır. iOS'ta Apple üzerinden isteğe bağlı, tek seferlik tüketilebilir bahşişler sunulur; özellik açmaz ve abonelik değildir. Ödemeyi Apple işler. Kart veya banka bilgilerini almayız; uygulama satın alma kayıtlarını geliştiriciye ait bir sunucuya yüklemez.",
+          "Premium isteğe bağlıdır ve Apple'ın uygulama içi satın alma sistemiyle sunulur: aylık veya yıllık otomatik yenilenen abonelik ya da tek seferlik ömür boyu satın alma. Reklamları kaldırır ve ek özelliklerin kilidini açar. Ödemeyi Apple işler. Kart veya banka bilgilerini almayız ve uygulama satın alma kayıtlarını geliştiriciye ait bir sunucuya yüklemez. Abonelik, App Store hesap ayarlarından iptal edilebilir.",
+          "Ücretsiz sürümdeki reklamları Google AdMob sunar. Reklamlar kişiselleştirilmez: uygulama izleme izni istemez ve cihazın reklam kimliğini (IDFA) okumaz. Google, reklamları göstermek, ölçmek ve dolandırıcılığı önlemek için cihaz bilgilerini, uygulamaya özel bir tanımlayıcıyı, IP adresinden yaklaşık konumu, reklam etkileşimlerini ve tanılama verilerini kendi gizlilik politikası kapsamında toplayabilir. Gerekli olduğu yerlerde (ör. AEA ve Birleşik Krallık) uygulama Google'ın onay formuyla izin ister; seçim daha sonra uygulama ayarlarından değiştirilebilir. Premium reklamları kaldırır.",
         ],
       },
       website: {

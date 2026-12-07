@@ -21,7 +21,7 @@ const de: Dictionary = {
     privacy: {
       title: "Datenschutzerklärung — Another IPTV Player",
       description:
-        "Die App enthält keine Werbe- oder Tracking-SDKs. Lokale Daten, freiwillige Supportberichte und Apple-Käufe werden nachfolgend erläutert.",
+        "Die kostenlose Version zeigt Werbung von Google AdMob; Premium entfernt sie. Die App enthält keine Analyse- oder Tracking-SDKs. Lokale Daten, freiwillige Supportberichte und Apple-Käufe werden nachfolgend erläutert.",
     },
   },
 
@@ -329,13 +329,14 @@ const de: Dictionary = {
       app: {
         title: "Die App",
         intro:
-          "Die App enthält keine Werbe- oder Tracking-SDKs. Lokale Daten, freiwillige Supportberichte und Apple-Käufe werden nachfolgend erläutert.",
+          "Die kostenlose Version zeigt Werbung von Google AdMob; Premium entfernt sie. Die App enthält keine Analyse- oder Tracking-SDKs. Lokale Daten, freiwillige Supportberichte und Apple-Käufe werden nachfolgend erläutert.",
         points: [
           "IPTV-Playlists, Zugangsdaten und Senderlisten werden nur lokal auf deinem Gerät gespeichert.",
           "Support in iOS 3.0.0 ist freiwillig. Berichte enthalten deine Nachricht, App- und iOS-Version, Gerätemodell und Datum. Beim E-Mail-Versand erhalten wir und unser E-Mail-Anbieter Gmail auch deinen Absendernamen und deine E-Mail-Adresse. Es wird nichts automatisch gesendet.",
           "Diagnoseanhänge sind standardmäßig deaktiviert und können vorab angesehen werden. Lokale Protokolle enthalten App-Ereignisse, Wiedergabefehler und API-Antwortdetails; das Archiv hat eine Größen- und Altersgrenze von sieben Tagen. Erkannte URLs und Zugangsdatenfelder werden unkenntlich gemacht. Prüfe den Inhalt vor dem Teilen.",
           "Support-E-Mails und Anhänge dienen der Bearbeitung von Anfragen und Fehlern, nicht Werbung oder Tracking. Wir löschen sie spätestens 30 Tage nach Abschluss der Anfrage aus unserem Supportpostfach. Eine frühere Löschung kannst du unter bsogulcan@gmail.com anfordern. Für Kopien bei deinem E-Mail- oder Freigabeanbieter gelten dessen Aufbewahrungsregeln.",
-          "Die App bleibt kostenlos. iOS bietet freiwillige, einmalige Verbrauchskäufe als Trinkgeld über Apple; sie schalten keine Funktionen frei und sind keine Abonnements. Apple verarbeitet Zahlungen. Wir erhalten keine Karten- oder Bankdaten; die App lädt keine Kaufbelege auf einen Entwicklerserver hoch.",
+          "Premium ist freiwillig und wird über Apples In-App-Kauf angeboten: als monatliches oder jährliches, automatisch verlängertes Abo oder als einmaliger Kauf auf Lebenszeit. Premium entfernt die Werbung und schaltet zusätzliche Funktionen frei. Apple verarbeitet die Zahlung. Wir erhalten keine Karten- oder Bankdaten, und die App lädt keine Kaufdaten auf einen Server des Entwicklers hoch. Abos können in den Einstellungen des App-Store-Accounts gekündigt werden.",
+          "Werbung in der kostenlosen Version wird von Google AdMob ausgeliefert. Sie ist nicht personalisiert: Die App fragt nicht nach Tracking und liest die Werbe-ID des Geräts (IDFA) nicht aus. Um Werbung anzuzeigen, zu messen und Betrug zu verhindern, kann Google Geräteinformationen, eine app-spezifische Kennung, den ungefähren Standort anhand der IP-Adresse, Werbeinteraktionen und Diagnosedaten erheben; dafür gilt die Datenschutzerklärung von Google. Wo erforderlich (etwa im EWR und im Vereinigten Königreich), fragt die App über das Einwilligungsformular von Google nach Zustimmung; die Auswahl lässt sich später in den Einstellungen der App ändern. Premium entfernt die Werbung.",
         ],
       },
       website: {

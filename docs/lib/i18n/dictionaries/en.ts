@@ -19,7 +19,7 @@ const en = {
     privacy: {
       title: "Privacy Policy — Another IPTV Player",
       description:
-        "The app has no advertising or tracking SDKs. Local storage, optional support reports, and Apple purchases are described below.",
+        "The free version shows ads from Google AdMob; Premium removes them. The app has no analytics or tracking SDKs. Local storage, optional support reports, and Apple purchases are described below.",
     },
   },
 
@@ -327,13 +327,14 @@ const en = {
       app: {
         title: "The App",
         intro:
-          "The app has no advertising or tracking SDKs. Local storage, optional support reports, and Apple purchases are described below.",
+          "The free version shows ads from Google AdMob; Premium removes them. The app has no analytics or tracking SDKs. Local storage, optional support reports, and Apple purchases are described below.",
         points: [
           "IPTV playlists, credentials, and channel lists are stored locally on your device only.",
           "Support in iOS 3.0.0 is optional. Reports include your message, app and iOS versions, device model, and date. Sending email also shares your sender name and email address with us and our email provider, Gmail. Nothing is sent automatically.",
           "Diagnostic attachments are off by default and can be previewed. Local logs include app events, playback errors, and API response details; the archive is size-limited with a seven-day age limit. Recognized URLs and credential fields are redacted, but review the content before sharing.",
           "Support emails and attachments are used to answer requests and troubleshoot, not for advertising or tracking. We delete them from our support mailbox within 30 days after the request closes. For earlier deletion, email bsogulcan@gmail.com. Your email or sharing provider's retention policies apply to its copies.",
-          "The app remains free. iOS offers optional, one-time consumable tips through Apple; they unlock no features and are not subscriptions. Apple handles payment. We do not receive card or bank details, and the app does not upload purchase records to a developer-operated server.",
+          "Premium is optional and sold through Apple's In-App Purchase: a monthly or yearly auto-renewing subscription, or a one-time lifetime purchase. It removes ads and unlocks extra features. Apple handles payment. We do not receive card or bank details, and the app does not upload purchase records to a developer server. You can cancel a subscription in your App Store account settings.",
+          "Ads in the free version are served by Google AdMob. They are not personalized: the app does not ask to track you and does not read your device's advertising identifier (IDFA). To show and measure ads and to prevent fraud, Google may collect device information, an app-specific identifier, approximate location from your IP address, ad interactions, and diagnostic data, under Google's privacy policy. Where required (for example in the EEA and the UK), the app asks for consent with Google's consent form; you can change your choice later in the app's settings. Premium removes ads.",
         ],
       },
       website: {
